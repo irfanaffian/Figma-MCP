@@ -1,4 +1,4 @@
-# Status Cavline Mobile App
+# Status Cavline — App Store Screenshot
 
 Diperbarui: 1 Desember 2026.
 

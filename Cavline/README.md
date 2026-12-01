@@ -6,7 +6,7 @@ Folder induk untuk proyek-proyek desain Cavline. Setiap proyek punya subfolder s
 
 | Proyek | Fokus | Status |
 | --- | --- | --- |
-| [Mobile App](./MobileApp/) | Screenshot App Store untuk aplikasi mobile Cavline | Belum mulai; halaman App Store Screenshot masih kosong |
+| [App Store Screenshot](./AppStoreScreenshot/) | Screenshot App Store untuk aplikasi mobile Cavline | Belum mulai; halaman App Store Screenshot masih kosong |
 
 ## Menambah proyek baru
 
