@@ -1,6 +1,6 @@
-# Cavline — App Store Screenshot
+# Cavline Mobile App
 
-Screenshot App Store untuk aplikasi mobile Cavline, dikerjakan di halaman App Store Screenshot pada file Figma Cavline Mobile App. Sumber desain editable berada di [Figma](https://www.figma.com/design/YKV12cRzbHl87mdD8Y1SW5/Cavline-Mobile-App).
+Proyek desain aplikasi mobile Cavline. Pekerjaan berikutnya: screenshot App Store. Sumber desain editable berada di [Figma](https://www.figma.com/design/YKV12cRzbHl87mdD8Y1SW5/Cavline-Mobile-App).
 
 ## Mulai di sini
 
